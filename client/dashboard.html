@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+  <div class="dashboard">
+    <h1>Student Dashboard</h1>
+
+    <div class="info">
+      <h2 id="userName"> </h2>
+      <p id="userEmail"> </p>
+      <p id="userContact"> </p>
+      <p id="userSemester"> </p>
+      <p id="userProject"> </p>
+    </div>
+
+    <button class="logout" onclick="logoutUser()">
+      Logout
+    </button>
+
+    <button class="update" onclick="updateAccount()">
+      Update Profile
+    </button>
+
+    <button class="delete" onclick="deleteAccount()">
+      Delete Account
+    </button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
